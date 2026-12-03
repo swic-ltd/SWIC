@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /
+
+User-agent: Googlebot
+User-agent: Yeti
+User-agent: Daumoa
+Allow: /
+Disallow: /html/
+Disallow: /img/
+Disallow: /SWIC/
+Disallow: /SWIC1/
+Disallow: /xe/
