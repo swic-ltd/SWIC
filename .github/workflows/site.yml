@@ -10,76 +10,76 @@
 name: Build and deploy site
 
 on:
- 1단계push:
- 1단계  branches: [main]
- 1단계workflow_dispatch:          # Actions 탭에서 "Run workflow" 버튼으로 수동 실행 가능
+  push:
+    branches: [main]
+  workflow_dispatch:          # Actions 탭에서 "Run workflow" 버튼으로 수동 실행 가능
 
 permissions:
- 1단계contents: write             # WebP 자동 커밋
- 1단계pages: write                # 홈페이지 배포
- 1단계id-token: write
+  contents: write             # WebP 자동 커밋
+  pages: write                # 홈페이지 배포
+  id-token: write
 
 concurrency:
- 1단계group: pages
- 1단계cancel-in-progress: false
+  group: pages
+  cancel-in-progress: false
 
 jobs:
- 1단계# 1단계: 사진 WebP 만들기 (항상 실행)
- 1단계images:
- 1단계  runs-on: ubuntu-latest
- 1단계  steps:
- 1단계    - uses: actions/checkout@v4
- 1단계      with:
- 1단계        fetch-depth: 0
+  # 1단계: 사진 WebP 만들기 (항상 실행)
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
- 1단계    - uses: actions/setup-python@v5
- 1단계      with:
- 1단계        python-version: '3.12'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
- 1단계    - name: Make WebP for new or changed photos
- 1단계      run: |
- 1단계        pip install --quiet pillow
- 1단계        BEFORE="${{ github.event.before }}"
- 1단계        if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
- 1단계          CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}" -- 'img/*' | grep -iE '\.(jpe?g|png)$' || true)
- 1단계        else
- 1단계          CHANGED=""
- 1단계        fi
- 1단계        echo "Changed photos: $CHANGED"
- 1단계        python3 tools/images.py $CHANGED
+      - name: Make WebP for new or changed photos
+        run: |
+          pip install --quiet pillow
+          BEFORE="${{ github.event.before }}"
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}" -- 'img/*' | grep -iE '\.(jpe?g|png)$' || true)
+          else
+            CHANGED=""
+          fi
+          echo "Changed photos: $CHANGED"
+          python3 tools/images.py $CHANGED
 
- 1단계    - name: Save WebP files back to the repository
- 1단계      run: |
- 1단계        git config user.name "github-actions[bot]"
- 1단계        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
- 1단계        git add -A img *.htm *.html
- 1단계        if ! git diff --cached --quiet; then
- 1단계          git commit -m "Auto: WebP update"
- 1단계          git push
- 1단계        fi
+      - name: Save WebP files back to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A img *.htm *.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto: WebP update"
+            git push
+          fi
 
- 1단계# 2단계: 홈페이지 배포 (저장소가 공개(Public)일 때만 실행)
- 1단계deploy:
- 1단계  needs: images
- 1단계  if: ${{ !github.event.repository.private }}
- 1단계  runs-on: ubuntu-latest
- 1단계  environment:
- 1단계    name: github-pages
- 1단계    url: ${{ steps.deploy.outputs.page_url }}
- 1단계  steps:
- 1단계    - uses: actions/checkout@v4
- 1단계      with:
- 1단계        ref: main               # 1단계에서 자동 커밋한 WebP까지 포함된 최신 상태
+  # 2단계: 홈페이지 배포 (저장소가 공개(Public)일 때만 실행)
+  deploy:
+    needs: images
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main               # 1단계에서 자동 커밋한 WebP까지 포함된 최신 상태
 
- 1단계    - name: Collect website files only
- 1단계      run: |
- 1단계        mkdir _site
- 1단계        rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'tools' \
- 1단계                 --exclude 'README.md' --exclude 'CLAUDE.md' ./ _site/
+      - name: Collect website files only
+        run: |
+          mkdir _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'tools' \
+                   --exclude 'README.md' --exclude 'CLAUDE.md' ./ _site/
 
- 1단계    - uses: actions/configure-pages@v5
- 1단계    - uses: actions/upload-pages-artifact@v3
- 1단계      with:
- 1단계        path: _site
- 1단계    - id: deploy
- 1단계      uses: actions/deploy-pages@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
