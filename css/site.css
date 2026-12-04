@@ -1,6 +1,5 @@
 /* SWIC Korea — responsive rebuild of the original 1300px layout.
    Desktop (>=1100px) keeps the original look; tablet/phone reflow. */
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto+Condensed:wght@700&display=swap');
 
 :root{
   --red:#BB0000; --red2:#CC0000; --orange:#FFA800; --orange2:#EE9D00;
