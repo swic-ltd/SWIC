@@ -208,3 +208,43 @@ h2{font:700 15px/1.4 Arial,sans-serif;color:var(--orange2);margin:0 0 6px}
   .caps>div:empty{display:none}
   .bar{margin:14px 0 30px}
 }
+/* generic pages */
+.gen .txt,.gen .cols{margin-bottom:10px}
+.cols{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:60px}
+.rowg.free img{aspect-ratio:auto;height:100%;object-fit:cover}
+.bars{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px;margin:-10px 0 50px}
+.bars .bar{margin:0}
+.mixed{display:grid;grid-template-columns:700px 1fr;gap:20px;align-items:start;margin-bottom:20px}
+.mimg{display:grid;gap:20px}.mixed>div:first-child img{margin-top:20px}
+.kv{border-collapse:collapse;margin:4px 0}.kv td{padding:1px 16px 1px 0;vertical-align:top}
+.kv td:nth-child(2){text-align:right}
+p.sp{height:12px}
+.map{position:relative;aspect-ratio:1220/560;margin:20px 0;background:#eee}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* contact (black like the original) */
+.contact{background:#000;color:#ccc}
+.contact p,.contact td{color:#ccc}
+.contact h2{margin-top:26px}
+.contact .who{color:#eee;margin-top:22px;font-weight:600}
+.contact .who small{color:#999;font-weight:400}
+.contact .kv td{padding-right:40px}.contact .kv td:nth-child(2){text-align:left}
+.contact a{color:#fff}.contact a:hover{color:var(--red2)}
+.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid #BBB;border-left:1px solid #BBB;margin-top:20px;background:#fff}
+.logos div{border-right:1px solid #BBB;border-bottom:1px solid #BBB;padding:4px}
+.logos img{width:100%}
+/* legal */
+.legal{max-width:1000px}
+.legal h2{margin-top:20px}.legal p{text-align:justify}
+@media (max-width:1100px){.mixed{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cols{gap:30px}}
+@media (max-width:820px){
+  .cols,.mixed{grid-template-columns:1fr}
+  .rowg.free{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bars{grid-template-columns:1fr;margin-top:0}
+  .logos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .map{aspect-ratio:4/3}
+  .legal p{text-align:left}
+}
+.fmbtn{display:flex;justify-content:center;gap:30px;margin:10px 0 30px}
+.fmbtn a{display:block;width:180px;height:40px;overflow:hidden}
+.fmbtn img{width:180px;max-width:none}
+.fmbtn a:hover img{margin-top:-40px}
