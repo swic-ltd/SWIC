@@ -12,16 +12,22 @@
 </head>
 <body>
 <div class="sheet">
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
-  <section class="phero pan"><img class="sky" src="img/3_Engineering/en01-2.jpg" alt=""><img class="fg" src="img/3_Engineering/en01-1.png" alt=""></section>
+<!-- ===== 페이지 맨 위 큰 사진 (pan = 뒤 배경이 천천히 흐르는 효과) ===== -->
+  <section class="phero pan"><picture><source srcset="img/3_Engineering/en01-2.webp" type="image/webp"><img class="sky" src="img/3_Engineering/en01-2.jpg" alt=""></picture><picture><source srcset="img/3_Engineering/en01-1.webp" type="image/webp"><img class="fg" src="img/3_Engineering/en01-1.png" alt=""></picture></section>
+<!-- ===== 본문 시작 ===== -->
   <main class="page gen">
 <div class="txt"><h1>SWIC ENGINEERING</h1>
 <p>• SWIC has a dedicated Engineering Division for strength calculation, drafting, detail / production engineering, drawing / specification control and technical consultation.</p>
 <p>• SWIC also successfully secured and has engineering partners to meet with Project requirements.</p>
 <p>• Offshore, Plant or Ship Building technologies are continuously developing and improving with innovative new technologies.</p>
 <p>• SWIC as a manufacturer targeting ZERO Defect and BEST Quality, we keep increasing our Engineering Capability to meet clients&#x27; satisfaction.</p></div>
+<!-- ─── 회색 구분선 ─── -->
 <div class="sep"></div>
-<div class="rowg free" style="--n:3"><img src="img/3_Engineering/en02-1.jpg" alt="" loading="lazy"><img src="img/3_Engineering/en02-2.jpg" alt="" loading="lazy"><img src="img/3_Engineering/en02-3.jpg" alt="" loading="lazy"></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div class="rowg free" style="--n:3"><picture><source srcset="img/3_Engineering/en02-1.webp" type="image/webp"><img src="img/3_Engineering/en02-1.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/3_Engineering/en02-2.webp" type="image/webp"><img src="img/3_Engineering/en02-2.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/3_Engineering/en02-3.webp" type="image/webp"><img src="img/3_Engineering/en02-3.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: AUTOCAD ENGINEERING WITH NAVIS -->
 <div class="bars" style="--n:3"><div class="bar"><h2>AUTOCAD ENGINEERING WITH NAVIS</h2></div><div class="bar"><h2>3D REVIEW AND ANALYSIS</h2></div><div class="bar"><h2>FIELD ENGINEERING / CORRECTION</h2></div></div>
 <div class="txt"><h2>Engineering for Fabrication &amp; Construction</h2>
 <p>As a fabricator, we provide complete engineering service for fabrication based on client-given input and data. This includes detail drawing, procedures, specifications, calculations, and cover all relevant manufacturing, fabrication, inspection, quality control and mechanical completion and commissioning checks.</p>
@@ -52,7 +58,10 @@
 <p>The value engineering process divides the total project’s scope of work into components, examining each individual component for alternatives that offer benefits in the areas of engineering design, equipment and material selection, construction and operations and maintenance. It is a structured application of proven techniques, applied at multiple phases of the project, with the primary objective to identify cost reductions.</p>
 <p>Value engineering is an area in which we excel, with an established record of success in achieving major cost benefits for our Clients.</p></div>
   </main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>

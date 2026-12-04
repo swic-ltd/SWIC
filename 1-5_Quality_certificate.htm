@@ -12,23 +12,31 @@
 </head>
 <body>
 <div class="sheet">
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
-  <section class="phero"><img src="img/1_SWIC/SW04.jpg" alt=""></section>
+<!-- ===== 페이지 맨 위 큰 사진 (pan = 뒤 배경이 천천히 흐르는 효과) ===== -->
+  <section class="phero"><picture><source srcset="img/1_SWIC/SW04.webp" type="image/webp"><img src="img/1_SWIC/SW04.jpg" alt=""></picture></section>
+<!-- ===== 회색 하위 메뉴 바 : js/layout.js ===== -->
   <script src="js/layout.js" data-part="sub"></script>
-  <main class="page"><div class="certs">
-<figure><img src="img/1_SWIC/SW04_iso9001.jpg" alt="ISO 9001:2015" loading="lazy"><figcaption>ISO 9001:2015</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_iso14001.jpg" alt="ISO 14001:2015" loading="lazy"><figcaption>ISO 14001:2015</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_iso45001.jpg" alt="ISO 45001:2018" loading="lazy"><figcaption>ISO 45001:2018</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_asmes.jpg" alt="ASME STAMP S" loading="lazy"><figcaption>ASME STAMP S</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_asmeu.jpg" alt="ASME STAMP U" loading="lazy"><figcaption>ASME STAMP U</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_asmepp.jpg" alt="ASME STAMP PP" loading="lazy"><figcaption>ASME STAMP PP</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_asmenb.jpg" alt="ASME NB" loading="lazy"><figcaption>ASME NB</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_dnv.jpg" alt="DNV-GL SHOP APPROVAL (STRUCTURE / PIPING)" loading="lazy"><figcaption>DNV-GL SHOP APPROVAL<br>(STRUCTURE / PIPING)</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_HHI1.jpg" alt="HYUNDAI HEAVY INDUSTRIES AWARD 2010" loading="lazy"><figcaption>HYUNDAI HEAVY INDUSTRIES<br>AWARD 2010</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_HHI2.jpg" alt="HYUNDAI HEAVY INDUSTRIES AWARD 2006" loading="lazy"><figcaption>HYUNDAI HEAVY INDUSTRIES<br>AWARD 2006</figcaption></figure>
-<figure><img src="img/1_SWIC/SW04_HHI3.jpg" alt="HHI - SELF INSPECTION QUALITY AWARD" loading="lazy"><figcaption>HHI - SELF INSPECTION<br>QUALITY AWARD</figcaption></figure>
+<!-- ===== 본문 시작 ===== -->
+  <main class="page"><!-- 인증서 격자 : 사진 + 아래 제목(figcaption) -->
+<div class="certs">
+<figure><picture><source srcset="img/1_SWIC/SW04_iso9001.webp" type="image/webp"><img src="img/1_SWIC/SW04_iso9001.jpg" alt="ISO 9001:2015" loading="lazy"></picture><figcaption>ISO 9001:2015</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_iso14001.webp" type="image/webp"><img src="img/1_SWIC/SW04_iso14001.jpg" alt="ISO 14001:2015" loading="lazy"></picture><figcaption>ISO 14001:2015</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_iso45001.webp" type="image/webp"><img src="img/1_SWIC/SW04_iso45001.jpg" alt="ISO 45001:2018" loading="lazy"></picture><figcaption>ISO 45001:2018</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_asmes.webp" type="image/webp"><img src="img/1_SWIC/SW04_asmes.jpg" alt="ASME STAMP S" loading="lazy"></picture><figcaption>ASME STAMP S</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_asmeu.webp" type="image/webp"><img src="img/1_SWIC/SW04_asmeu.jpg" alt="ASME STAMP U" loading="lazy"></picture><figcaption>ASME STAMP U</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_asmepp.webp" type="image/webp"><img src="img/1_SWIC/SW04_asmepp.jpg" alt="ASME STAMP PP" loading="lazy"></picture><figcaption>ASME STAMP PP</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_asmenb.webp" type="image/webp"><img src="img/1_SWIC/SW04_asmenb.jpg" alt="ASME NB" loading="lazy"></picture><figcaption>ASME NB</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_dnv.webp" type="image/webp"><img src="img/1_SWIC/SW04_dnv.jpg" alt="DNV-GL SHOP APPROVAL (STRUCTURE / PIPING)" loading="lazy"></picture><figcaption>DNV-GL SHOP APPROVAL<br>(STRUCTURE / PIPING)</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_HHI1.webp" type="image/webp"><img src="img/1_SWIC/SW04_HHI1.jpg" alt="HYUNDAI HEAVY INDUSTRIES AWARD 2010" loading="lazy"></picture><figcaption>HYUNDAI HEAVY INDUSTRIES<br>AWARD 2010</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_HHI2.webp" type="image/webp"><img src="img/1_SWIC/SW04_HHI2.jpg" alt="HYUNDAI HEAVY INDUSTRIES AWARD 2006" loading="lazy"></picture><figcaption>HYUNDAI HEAVY INDUSTRIES<br>AWARD 2006</figcaption></figure>
+<figure><picture><source srcset="img/1_SWIC/SW04_HHI3.webp" type="image/webp"><img src="img/1_SWIC/SW04_HHI3.jpg" alt="HHI - SELF INSPECTION QUALITY AWARD" loading="lazy"></picture><figcaption>HHI - SELF INSPECTION<br>QUALITY AWARD</figcaption></figure>
 </div></main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>

@@ -12,24 +12,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto+Condensed:wght@700&display=swap">
 <link rel="stylesheet" href="css/site.css">
+<script>try{if(sessionStorage.getItem("swicIntro"))document.documentElement.className+=" nointro";else sessionStorage.setItem("swicIntro","1")}catch(e){}</script>
 </head>
 <body>
+<!-- 인트로: 회색 화면 → SWIC 로고 → 사라짐 (css/site.css 의 .intro1/.intro2, 방문당 1회) -->
+<div class="intro1" aria-hidden="true"></div><div class="intro2" aria-hidden="true"></div>
 <div class="sheet">
 
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
 
+<!-- ===== 메인 슬라이드 사진 6장 (5초마다 넘어감, js/site.js) ===== -->
   <section class="hero" aria-label="SWIC projects">
     <div class="slides" id="slides">
-      <figure><img src="img/1_SWIC/p01.jpg" alt="SWIC Korea"></figure>
-      <figure><img src="img/1_SWIC/p02.jpg" alt="Offshore" loading="lazy"></figure>
-      <figure><img src="img/1_SWIC/p03.jpg" alt="Marine (ship building)" loading="lazy"></figure>
-      <figure><img src="img/1_SWIC/p04.jpg" alt="Petrochemical plant" loading="lazy"></figure>
-      <figure><img src="img/1_SWIC/p05.jpg" alt="Offshore pipe spool" loading="lazy"></figure>
-      <figure><img src="img/1_SWIC/p06.jpg" alt="Subsea" loading="lazy"></figure>
+      <figure><picture><source srcset="img/1_SWIC/p01.webp" type="image/webp"><img src="img/1_SWIC/p01.jpg" alt="SWIC Korea"></picture></figure>
+      <figure><picture><source srcset="img/1_SWIC/p02.webp" type="image/webp"><img src="img/1_SWIC/p02.jpg" alt="Offshore" loading="lazy"></picture></figure>
+      <figure><picture><source srcset="img/1_SWIC/p03.webp" type="image/webp"><img src="img/1_SWIC/p03.jpg" alt="Marine (ship building)" loading="lazy"></picture></figure>
+      <figure><picture><source srcset="img/1_SWIC/p04.webp" type="image/webp"><img src="img/1_SWIC/p04.jpg" alt="Petrochemical plant" loading="lazy"></picture></figure>
+      <figure><picture><source srcset="img/1_SWIC/p05.webp" type="image/webp"><img src="img/1_SWIC/p05.jpg" alt="Offshore pipe spool" loading="lazy"></picture></figure>
+      <figure><picture><source srcset="img/1_SWIC/p06.webp" type="image/webp"><img src="img/1_SWIC/p06.jpg" alt="Subsea" loading="lazy"></picture></figure>
     </div>
     <button class="arrow prev" aria-label="Previous">&#8249;</button>
     <button class="arrow next" aria-label="Next">&#8250;</button>
   </section>
+<!-- 슬라이드 아래 탭 6개 (순서는 위 사진 순서와 같아야 해요) -->
   <div class="thumbs" id="thumbs" role="tablist">
     <button role="tab"><b>SWIC KOREA</b></button>
     <button role="tab"><b>OFFSHORE</b></button>
@@ -40,6 +46,7 @@
   </div>
   <div class="rule"></div>
 
+<!-- ===== 본문 시작 ===== -->
   <main class="intro">
     <div>
       <h1>SWIC KOREA</h1>
@@ -55,11 +62,15 @@
       <p>• Detail Engineering Service</p>
     </div>
   </main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- 회사 영상 : data-yt = 유튜브 영상 ID. 누를 때만 불러와서 첫 화면이 빨라요 -->
   <section class="video" style="background-image:url(img/1_SWIC/p02.jpg)" data-yt="Md7ccqxPuO0">
     <button aria-label="Play SWIC Korea video"><span class="play"></span>SWIC KOREA VIDEO</button>
   </section>
 
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>

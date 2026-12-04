@@ -12,9 +12,13 @@
 </head>
 <body>
 <div class="sheet">
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
-  <section class="phero"><img src="img/1_SWIC/SW02.jpg" alt=""></section>
+<!-- ===== 페이지 맨 위 큰 사진 (pan = 뒤 배경이 천천히 흐르는 효과) ===== -->
+  <section class="phero"><picture><source srcset="img/1_SWIC/SW02.webp" type="image/webp"><img src="img/1_SWIC/SW02.jpg" alt=""></picture></section>
+<!-- ===== 회색 하위 메뉴 바 : js/layout.js ===== -->
   <script src="js/layout.js" data-part="sub"></script>
+<!-- ===== 본문 시작 ===== -->
   <main class="page">
 <div class="pol doc">
 <div class="big">인권경영방침<br>(Human Rights Management Policy)</div>
@@ -73,7 +77,10 @@
 <div><b>SWIC Ltd.</b><b>Chief Executive Officer: Philip KIM <span style="font-weight:400">(Seal omitted)</span></b></div></div>
 </div>
   </main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>

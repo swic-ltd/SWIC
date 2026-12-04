@@ -12,17 +12,26 @@
 </head>
 <body>
 <div class="sheet">
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
-  <section class="phero"><img src="img/4_Facilities/factory3.jpg" alt=""></section>
+<!-- ===== 페이지 맨 위 큰 사진 (pan = 뒤 배경이 천천히 흐르는 효과) ===== -->
+  <section class="phero"><picture><source srcset="img/4_Facilities/factory3.webp" type="image/webp"><img src="img/4_Facilities/factory3.jpg" alt=""></picture></section>
+<!-- ===== 회색 하위 메뉴 바 : js/layout.js ===== -->
   <script src="js/layout.js" data-part="sub"></script>
+<!-- ===== 본문 시작 ===== -->
   <main class="page gen">
-<div class="cols" style="--n:2"><div><h1>SWIC KOREA - ONSAN FACTORY No. 1</h1>
+<div class="fo-top"><div><h1>SWIC KOREA - ONSAN FACTORY No. 1</h1>
 <p>Since the establishment of SWIC Korea, over the last 20+ years, with increasing demands and customer&#x27;s requirements, SWIC did not fear to invest and increase manufacturing capability in terms of both human and facility resources. Recently, SWIC centralized all of its fabrication resources, facilities and manpower within vicinity of less than 5 minutes drive distance from the HQ. All factories are now located in Onsan Industrial Complex, the Largest Industrial Complex in South Korea, which provides the utmost infrastructure for our Offshore, Plant or Marine Projects.</p></div><div><h1>FAC#2 FACILITY SPECIFICATION</h1>
-<table class="kv"><tr><td>• OFFICE</td><td>880</td><td>㎡</td></tr><tr><td>• SHOP + FACILITY</td><td>4,273</td><td>㎡</td></tr><tr><td>• GANTRY / YARD</td><td>12,855</td><td>㎡</td></tr><tr><td>• TOTAL</td><td>18,008</td><td>㎡</td></tr></table></div></div>
+<table class="kv area"><tr><td>• OFFICE</td><td>880</td><td>㎡</td></tr><tr><td>• SHOP + FACILITY</td><td>4,273</td><td>㎡</td></tr><tr><td>• GANTRY / YARD</td><td>12,855</td><td>㎡</td></tr><tr><td>• TOTAL</td><td>18,008</td><td>㎡</td></tr></table></div></div>
+<!-- ─── 회색 구분선 ─── -->
 <div class="sep"></div>
+<!-- 구글 지도 (iframe 주소를 바꾸면 위치가 바뀜) -->
 <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m22!1m12!1m3!1d2089.2887055881624!2d129.32926561470947!3d35.41972710550449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m7!1i0!3e6!4m0!4m3!3m2!1d35.4202906!2d129.3291444!5e1!3m2!1sen!2s!4v1412409946884" loading="lazy" title="Map" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   </main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>

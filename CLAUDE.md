@@ -22,7 +22,7 @@ Claude는 단순한 코딩 도우미가 아니라 **수석 소프트웨어 아�
 
 ## 경량화 기준 (반드시 유지)
 
-데이터가 느린 나라에서도 사진이 많은 페이지가 빠르게 떠야 한다.
+데이터가 느린 나라에서도 사진이 많은 페이지가 빠르게 떠야 한다. 오래된 기기와 IE에서도 최소한 내용은 다 보여야 한다(배치는 단순해도 됨).
 - 프레임워크, jQuery, 무거운 라이브러리를 쓰지 않는다. 순수 HTML, CSS, JS만 쓴다.
 - 첫 화면 아래 사진은 모두 `loading="lazy"`로 넣는다.
 - 새 사진은 웹용으로 줄이고 압축해서 넣는다. 원본, 고해상도 사진, PSD는 저장소에 올리지 않는다(구글 드라이브에 보관).
@@ -34,14 +34,22 @@ Claude는 단순한 코딩 도우미가 아니라 **수석 소프트웨어 아�
 - 페이지: `index.html`(+ 같은 내용의 `index.htm`), `1-0_SWIC.htm` 등. **기존 사이트와 파일 이름을 똑같이 유지**한다(예전 링크, 검색 결과 호환).
 - `js/layout.js`: **상단 메뉴, 하위 메뉴, 바닥글, 구글 애널리틱스**. 메뉴를 바꿀 때는 이 파일 하나만 고친다.
   각 페이지에 `<script src="js/layout.js" data-part="head|sub|foot">`로 들어간다.
-- `js/site.js`: 슬라이더, 모바일 메뉴, 하늘 흐름 효과, 사진 페이드, References 표, 유튜브 지연 로딩.
+- `js/site.js`: 슬라이더, 모바일 메뉴, 하늘 흐름 효과, 사진 페이드, References 표, 유튜브 지연 로딩. **IE11도 읽을 수 있는 ES5 문법으로만 작성한다.**
+- 메인 인트로(회색 화면 → SWIC 로고 → 사라짐)는 원본 prologue.js와 같은 타이밍의 순수 CSS 애니메이션(`.intro1`, `.intro2`).
+- 사진: `img/` 안의 JPG/PNG마다 WebP가 함께 있고, 페이지는 `<picture>`로 WebP 우선, 미지원 브라우저는 JPG를 받는다. WebP 생성과 `<picture>` 연결은 push 때 자동(`.github/workflows/site.yml` → `tools/images.py`). 수동 실행도 가능.
 - `css/site.css`: 공통 스타일. PC(1100px 이상)는 원래 1300px 디자인 그대로, 태블릿과 휴대폰은 재배치.
-- `data/references.json`: Fabrication References 표 데이터(7개 분야).
+- `data/references.js`: Fabrication References 표 데이터(7개 분야). 일반 스크립트 형식이라 PC 파일로 열어도, IE에서도 표가 보인다.
 - `img/`: 페이지 사진(원래 사이트와 같은 폴더 구조). `images/`: 로고, 배경 등 공통 이미지.
 - `robots.txt`: 모든 검색엔진 허용. `sitemap.xml`: https 주소 기준.
 - 구글/네이버 소유 확인 파일(`google*.html`, `naver*.html`)은 지우지 않는다.
 
 ## 작업 방식
+
+- **원본은 GitHub 저장소 하나뿐이다.** 사용자도 GitHub에서 직접 수정한다. 구글 드라이브 zip은 보관용 사본이다.
+- **작업 시작 전 반드시:** 최신 상태를 받고(`git pull`), 지난 작업 이후 사용자가 바꾼 커밋과 파일을 `git log`/`git diff`로 확인해 **먼저 요약해서 알린 뒤** 그 위에서 작업한다. 사용자의 수정을 덮어쓰지 않는다.
+- 페이지 생성 스크립트는 쓰지 않는다(은퇴). HTML 파일을 직접 고친다.
+- 사진의 WebP는 `.github/workflows/site.yml`이 push 때 자동 생성한다(`tools/images.py`). 배포도 이 워크플로가 한다(Pages 소스 = GitHub Actions). 홈페이지에는 `tools/`, `README.md`, `CLAUDE.md`, `.github/`를 올리지 않는다.
+- 코드에는 한국어 주석으로 구역을 표시한다(사용자가 직접 수정함). 새로 만드는 구역에도 같은 방식으로 주석을 단다.
 
 - 공개 전 확인: 수정한 결과는 Claude 미리보기(아티팩트)로 먼저 보여주고, 승인 후 커밋한다.
 - 커밋 메시지는 무엇을 왜 바꿨는지 한 줄로 적는다.

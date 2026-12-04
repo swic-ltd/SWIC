@@ -12,10 +12,14 @@
 </head>
 <body>
 <div class="sheet">
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
-  <section class="phero pan"><img class="sky" src="img/1_SWIC/sw01-2.jpg" alt=""><img class="fg" src="img/1_SWIC/sw01-1.png" alt=""></section>
+<!-- ===== 페이지 맨 위 큰 사진 (pan = 뒤 배경이 천천히 흐르는 효과) ===== -->
+  <section class="phero pan"><picture><source srcset="img/1_SWIC/sw01-2.webp" type="image/webp"><img class="sky" src="img/1_SWIC/sw01-2.jpg" alt=""></picture><picture><source srcset="img/1_SWIC/sw01-1.webp" type="image/webp"><img class="fg" src="img/1_SWIC/sw01-1.png" alt=""></picture></section>
+<!-- ===== 회색 하위 메뉴 바 : js/layout.js ===== -->
   <script src="js/layout.js" data-part="sub"></script>
 
+<!-- ===== 본문 시작 ===== -->
   <main class="page">
     <h1>SWIC KOREA</h1>
     <p>Founded in Late 1993, SWIC KOREA is one of the Most Trusted and Honorable OEM Manufacturing Partner and Turn Key Service Provider to the Oil &amp; Gas, Offshore, Onshore, Subsea, Heavy Industry, Shipyard and Industrial / Chemical / Petrochemical Plants worldwide.</p>
@@ -25,7 +29,7 @@
     <p>• Fully equipped one-stop solution for manufacturing - including machining, fabrication, assembly, blasting &amp; painting, NDT with RT bunker facility.</p>
     <div class="gap"></div>
     <div class="two">
-      <div class="pan panbox"><img class="sky" src="img/1_SWIC/sw02-2.jpg" alt="" style="--pw:580px"><img class="fg" src="img/1_SWIC/sw02-1.png" alt="" style="position:absolute;inset:0"></div>
+      <div class="pan panbox"><picture><source srcset="img/1_SWIC/sw02-2.webp" type="image/webp"><img class="sky" src="img/1_SWIC/sw02-2.jpg" alt="" style="--pw:580px"></picture><picture><source srcset="img/1_SWIC/sw02-1.webp" type="image/webp"><img class="fg" src="img/1_SWIC/sw02-1.png" alt="" style="position:absolute;inset:0"></picture></div>
       <div><h2>HISTORY</h2><table class="hist"><tr><td>2017</td><td>SWIC changes Company name to SWIC Ltd.<br>20 million Export Tower awarded by the Ministry of Commerce</td></tr>
 <tr><td>2016</td><td>Mr. Jeen Hyung (PHILIP) Kim appointed as Chief Executive Officer<br>Registered as a vendor with ENI SAIPEM<br>5, 10 million Export Tower Awarded by the Ministry of Commerce</td></tr>
 <tr><td>2015</td><td>Registered as a 1st vendor with Samsung Heavy Industries Co., Ltd. (SHI)<br>Acquired ISO 9001, ISO 14001, and OHSAS 18001 Certified by Hartford USA.<br>Acquired ASME Certificates "S", "PP", "U", "U2"<br>3 million Export Tower Awarded by the Ministry of Commerce</td></tr>
@@ -42,15 +46,19 @@
 <tr><td>1995</td><td>Changed Head Office to Ulsan Oedong Industrial Complex<br>- Structural Steel Fabrication</td></tr>
 <tr><td>1993</td><td>Established a Company &ldquo;SAMCHANG&rdquo;</td></tr></table></div>
     </div>
-    <div class="sep"></div>
+    <!-- ─── 회색 구분선 ─── -->
+<div class="sep"></div>
     <h1>SWIC ORGANIZATION</h1>
     <div class="gap" style="height:30px"></div>
-    <img src="img/1_SWIC/org.png" alt="SWIC organization chart">
-    <div class="fade" data-fade>
-      <img class="on" src="img/1_SWIC/sw01-3.jpg" alt="SWIC facilities"><img src="img/1_SWIC/sw01-4.jpg" alt="" loading="lazy"><img src="img/1_SWIC/sw01-5.jpg" alt="" loading="lazy">
+    <picture><source srcset="img/1_SWIC/org.webp" type="image/webp"><img src="img/1_SWIC/org.png" alt="SWIC organization chart"></picture>
+    <div class="stack">
+      <picture><source srcset="img/1_SWIC/sw01-3.webp" type="image/webp"><img src="img/1_SWIC/sw01-3.jpg" alt="SWIC facilities" loading="lazy"></picture><picture><source srcset="img/1_SWIC/sw01-4.webp" type="image/webp"><img src="img/1_SWIC/sw01-4.jpg" alt="SWIC facilities" loading="lazy"></picture><picture><source srcset="img/1_SWIC/sw01-5.webp" type="image/webp"><img src="img/1_SWIC/sw01-5.jpg" alt="SWIC team" loading="lazy"></picture>
     </div>
   </main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>

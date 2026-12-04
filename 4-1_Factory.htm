@@ -12,30 +12,52 @@
 </head>
 <body>
 <div class="sheet">
+<!-- ===== 상단 로고·메뉴 : js/layout.js 가 자동으로 그려요 (메뉴 이름·순서는 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="head"></script>
-  <section class="phero"><img src="img/4_Facilities/factory1.jpg" alt=""></section>
+<!-- ===== 페이지 맨 위 큰 사진 (pan = 뒤 배경이 천천히 흐르는 효과) ===== -->
+  <section class="phero"><picture><source srcset="img/4_Facilities/factory1.webp" type="image/webp"><img src="img/4_Facilities/factory1.jpg" alt=""></picture></section>
+<!-- ===== 회색 하위 메뉴 바 : js/layout.js ===== -->
   <script src="js/layout.js" data-part="sub"></script>
+<!-- ===== 본문 시작 ===== -->
   <main class="page gen">
-<div class="cols" style="--n:2"><div><h1>SWIC KOREA - HEAD QUARTER FACTORY</h1>
+<div class="fo-top"><div><h1>SWIC KOREA - HEAD QUARTER FACTORY</h1>
 <p>Since the establishment of SWIC Korea, over the last 20+ years, with increasing demands and customer&#x27;s requirements, SWIC did not fear to invest and increase manufacturing capability in terms of both human and facility resources. Recently, SWIC centralized all of its fabrication resources, facilities and manpower within vicinity of less than 5 minutes drive distance from the HQ. All factories are now located in Onsan Industrial Complex, the Largest Industrial Complex in South Korea, which provides the utmost infrastructure for our Offshore, Plant or Marine Projects.</p></div><div><h1>HQ FACILITY SPECIFICATION</h1>
-<table class="kv"><tr><td>• OFFICE (3 Floor)</td><td>1,890</td><td>㎡</td></tr><tr><td>• SHOP + FACILITY</td><td>15,747</td><td>㎡</td></tr><tr><td>• GANTRY / YARD</td><td>28,964</td><td>㎡</td></tr><tr><td>• MOVING SHELTER</td><td>4,200</td><td>㎡</td></tr><tr><td>• TOTAL</td><td>49,586</td><td>㎡</td></tr></table></div></div>
+<table class="kv area"><tr><td>• OFFICE (3 Floor)</td><td>1,890</td><td>㎡</td></tr><tr><td>• SHOP + FACILITY</td><td>15,747</td><td>㎡</td></tr><tr><td>• GANTRY / YARD</td><td>28,964</td><td>㎡</td></tr><tr><td>• MOVING SHELTER</td><td>4,200</td><td>㎡</td></tr><tr><td>• TOTAL</td><td>49,586</td><td>㎡</td></tr></table></div></div>
+<!-- ─── 회색 구분선 ─── -->
 <div class="sep"></div>
-<div class="rowg free" style="--n:1"><img src="img/4_Facilities/factory1-1.jpg" alt="" loading="lazy"></div>
-<div class="rowg free" style="--n:3"><img src="img/4_Facilities/hq01.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq02.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq03.jpg" alt="" loading="lazy"></div>
+<!-- 본사 항공사진 + 클릭 영역(a.hot). 위치는 left/top/width/height %로 지정, href="#아이디" 로 아래 사진 묶음에 연결 -->
+<div class="hotmap"><picture><source srcset="img/4_Facilities/factory1-1.webp" type="image/webp"><img src="img/4_Facilities/factory1-1.jpg" alt="" loading="lazy"></picture><a href="#shop-ab" class="hot" style="left:75.9%;top:65.5%;width:9.5%;height:3.8%" title="SHOP A / B" aria-label="SHOP A / B"></a><a href="#shop-c" class="hot" style="left:59.2%;top:42.5%;width:21.6%;height:3.8%" title="SHOP C : HEAVY WALL SHOP" aria-label="SHOP C : HEAVY WALL SHOP"></a><a href="#shop-def" class="hot" style="left:7.6%;top:39.9%;width:11.5%;height:3.8%" title="SHOP D / E / F" aria-label="SHOP D / E / F"></a><a href="#shop-g" class="hot" style="left:8.9%;top:49.6%;width:15.9%;height:3.8%" title="BLASTING CHAMBER" aria-label="BLASTING CHAMBER"></a><a href="#shop-g" class="hot" style="left:10.7%;top:63.2%;width:16.5%;height:3.8%" title="PAINTING SHOP (MS)" aria-label="PAINTING SHOP (MS)"></a><a href="#shop-g" class="hot" style="left:11.9%;top:77.3%;width:7.2%;height:3.8%" title="SHOP G" aria-label="SHOP G"></a><a href="#rt" class="hot" style="left:43.4%;top:80.3%;width:9.3%;height:3.8%" title="RT BUNKER" aria-label="RT BUNKER"></a><a href="#rt" class="hot" style="left:45.6%;top:34.7%;width:32.8%;height:3.8%" title="140m MOVING SHELTER YARD" aria-label="140m MOVING SHELTER YARD"></a><a href="#office" class="hot" style="left:78.9%;top:50.9%;width:10.5%;height:3.8%" title="HEAD OFFICE" aria-label="HEAD OFFICE"></a></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div id="shop-ab" class="rowg free" style="--n:3"><picture><source srcset="img/4_Facilities/hq01.webp" type="image/webp"><img src="img/4_Facilities/hq01.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq02.webp" type="image/webp"><img src="img/4_Facilities/hq02.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq03.webp" type="image/webp"><img src="img/4_Facilities/hq03.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: SHOP A / B : MACHINING and FABRICATION SHOP -->
 <div class="bars" style="--n:1"><div class="bar"><h2>SHOP A / B : MACHINING and FABRICATION SHOP</h2></div></div>
-<div class="rowg free" style="--n:3"><img src="img/4_Facilities/hq04.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq05.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq06.jpg" alt="" loading="lazy"></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div id="shop-c" class="rowg free" style="--n:3"><picture><source srcset="img/4_Facilities/hq04.webp" type="image/webp"><img src="img/4_Facilities/hq04.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq05.webp" type="image/webp"><img src="img/4_Facilities/hq05.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq06.webp" type="image/webp"><img src="img/4_Facilities/hq06.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: SHOP C : HEAVY WALL FABRICATION SHOP -->
 <div class="bars" style="--n:1"><div class="bar"><h2>SHOP C : HEAVY WALL FABRICATION SHOP</h2></div></div>
-<div class="rowg free" style="--n:3"><img src="img/4_Facilities/hq07.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq08.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq09.jpg" alt="" loading="lazy"></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div id="shop-def" class="rowg free" style="--n:3"><picture><source srcset="img/4_Facilities/hq07.webp" type="image/webp"><img src="img/4_Facilities/hq07.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq08.webp" type="image/webp"><img src="img/4_Facilities/hq08.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq09.webp" type="image/webp"><img src="img/4_Facilities/hq09.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: SHOP D / E / F : FABRICATION SHOPS -->
 <div class="bars" style="--n:1"><div class="bar"><h2>SHOP D / E / F : FABRICATION SHOPS</h2></div></div>
-<div class="rowg free" style="--n:3"><img src="img/4_Facilities/hq10.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq11.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq12.jpg" alt="" loading="lazy"></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div id="shop-g" class="rowg free" style="--n:3"><picture><source srcset="img/4_Facilities/hq10.webp" type="image/webp"><img src="img/4_Facilities/hq10.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq11.webp" type="image/webp"><img src="img/4_Facilities/hq11.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq12.webp" type="image/webp"><img src="img/4_Facilities/hq12.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: SHOP G : FABRICATION SHOP | BLASTING CHAMBER | PAINTING SHOP (MOVING SHELTER) -->
 <div class="bars" style="--n:1"><div class="bar"><h2>SHOP G : FABRICATION SHOP | BLASTING CHAMBER | PAINTING SHOP (MOVING SHELTER)</h2></div></div>
-<div class="rowg free" style="--n:3"><img src="img/4_Facilities/hq13.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq14.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq15.jpg" alt="" loading="lazy"></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div id="rt" class="rowg free" style="--n:3"><picture><source srcset="img/4_Facilities/hq13.webp" type="image/webp"><img src="img/4_Facilities/hq13.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq14.webp" type="image/webp"><img src="img/4_Facilities/hq14.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq15.webp" type="image/webp"><img src="img/4_Facilities/hq15.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: RADIO-GRAPHIC BUNKER | 140m MOVING SHELTER YARD - [L]60m+48m x [B]30m x [H]25m -->
 <div class="bars" style="--n:1"><div class="bar"><h2>RADIO-GRAPHIC BUNKER | 140m MOVING SHELTER YARD - [L]60m+48m x [B]30m x [H]25m</h2></div></div>
-<div class="rowg free" style="--n:3"><img src="img/4_Facilities/hq16.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq17.jpg" alt="" loading="lazy"><img src="img/4_Facilities/hq18.jpg" alt="" loading="lazy"></div>
+<!-- 사진 묶음 (한 줄 3칸, 사진 파일: img/ 폴더) -->
+<div id="office" class="rowg free" style="--n:3"><picture><source srcset="img/4_Facilities/hq16.webp" type="image/webp"><img src="img/4_Facilities/hq16.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq17.webp" type="image/webp"><img src="img/4_Facilities/hq17.jpg" alt="" loading="lazy"></picture><picture><source srcset="img/4_Facilities/hq18.webp" type="image/webp"><img src="img/4_Facilities/hq18.jpg" alt="" loading="lazy"></picture></div>
+<!-- 사진 제목: SWIC HEAD QUARTER OFFICE (3 FLOORS) -->
 <div class="bars" style="--n:1"><div class="bar"><h2>SWIC HEAD QUARTER OFFICE (3 FLOORS)</h2></div></div>
+<!-- 구글 지도 (iframe 주소를 바꾸면 위치가 바뀜) -->
 <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m21!1m12!1m3!1d2002.5835669690675!2d129.33726351600384!3d35.416349239496476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m6!3e6!4m0!4m3!3m2!1d35.4170225!2d129.3377222!5e1!3m2!1sko!2s!4v1476919936231" loading="lazy" title="Map" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   </main>
+<!-- ===== 본문 끝 ===== -->
 
+
+<!-- ===== 바닥글 : js/layout.js (저작권 연도도 그 파일에서 수정) ===== -->
   <script src="js/layout.js" data-part="foot"></script>
 </div>
 <script src="js/site.js"></script>
