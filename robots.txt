@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.sukwoo21.com/sitemap.xml
+
+# Daum 웹마스터도구 소유 확인 (지우지 마세요)
+#DaumWebMasterTool:ee6e66c9bb17f975fc2d88efca74a24ac3aad2e56d5063f4f10ee278325fb523:bP4otEqnO6ueGvsUbhOWPQ==
