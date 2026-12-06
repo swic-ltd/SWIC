@@ -31,7 +31,11 @@ Claude는 단순한 코딩 도우미가 아니라 **수석 소프트웨어 아�
 
 ## 구조
 
-- 페이지: `index.html`(+ 같은 내용의 `index.htm`), `1-0_SWIC.htm` 등. **기존 사이트와 파일 이름을 똑같이 유지**한다(예전 링크, 검색 결과 호환).
+- 페이지: `index.html`, `about.html`, `offshore.html` 등. 주소는 `.html`을 뺀 짧은 주소(`www.sukwoo21.com/offshore`)로 쓴다. GitHub Pages가 `.html`을 자동으로 찾아 준다.
+  - 페이지 사이 링크는 `.html` 없이 쓴다(`<a href="offshore">`). PC에서 파일을 직접 열 때는 `js/layout.js`가 `.html`을 자동으로 붙인다.
+  - 각 페이지 `<head>`에 `<link rel="canonical" href="https://www.sukwoo21.com/주소">`를 둔다(검색엔진에 대표 주소 알림).
+  - 2026-12-07 짧은 주소로 바꾸면서 예전 주소(`1-0_SWIC.htm` 등)는 사용자 결정으로 이동 파일 없이 정리했다(예전 링크는 404).
+  - 페이지 이름(=주소)은 함부로 바꾸지 않는다(예전 링크, 검색 결과가 깨짐). 바꿀 때는 사용자에게 먼저 알리고 `sitemap.xml`도 고친다.
 - `js/layout.js`: **상단 메뉴, 하위 메뉴, 바닥글, 구글 애널리틱스**. 메뉴를 바꿀 때는 이 파일 하나만 고친다.
   각 페이지에 `<script src="js/layout.js" data-part="head|sub|foot">`로 들어간다.
 - `js/site.js`: 슬라이더, 모바일 메뉴, 하늘 흐름 효과, 사진 페이드, References 표, 유튜브 지연 로딩. **IE11도 읽을 수 있는 ES5 문법으로만 작성한다.**
@@ -40,7 +44,7 @@ Claude는 단순한 코딩 도우미가 아니라 **수석 소프트웨어 아�
 - `css/site.css`: 공통 스타일. PC(1100px 이상)는 원래 1300px 디자인 그대로, 태블릿과 휴대폰은 재배치.
 - `data/references.js`: Fabrication References 표 데이터(7개 분야). 일반 스크립트 형식이라 PC 파일로 열어도, IE에서도 표가 보인다.
 - `img/`: 페이지 사진(원래 사이트와 같은 폴더 구조). `images/`: 로고, 배경 등 공통 이미지.
-- `robots.txt`: 모든 검색엔진 허용. `sitemap.xml`: https 주소 기준.
+- `robots.txt`: 모든 검색엔진 허용. `sitemap.xml`: `https://www.sukwoo21.com/` 짧은 주소 기준. 페이지를 추가·삭제하면 함께 고친다.
 - 구글/네이버 소유 확인 파일(`google*.html`, `naver*.html`)은 지우지 않는다.
 
 ## 작업 방식

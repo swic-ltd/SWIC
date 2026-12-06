@@ -17,11 +17,11 @@ SWIC Korea 회사 홈페이지의 원본 파일이에요. **이 저장소가 유
 ### 1. 글자 바꾸기
 | 바꿀 것 | 파일 |
 |---|---|
-| 각 페이지 본문 글 | 해당 페이지 파일 (예: `2-2_Marine.htm`). `<!-- ===== 본문 시작 ===== -->` 아래를 찾아요 |
+| 각 페이지 본문 글 | 해당 페이지 파일 (예: `marine.html`). `<!-- ===== 본문 시작 ===== -->` 아래를 찾아요 |
 | 상단 메뉴, 하위 메뉴 이름 | `js/layout.js` (NAV, SUB 목록) |
 | 바닥글 문구, 저작권 연도 | `js/layout.js` (맨 아래 foot 부분) |
 | REFERENCES 표 | `data/references.js` (안의 설명을 참고) |
-| 연락처, 이메일 | `6-0_Contact_us.htm` |
+| 연락처, 이메일 | `contact.html` |
 
 ### 2. 사진 바꾸기 / 추가하기 (WebP는 자동이에요)
 - **바꾸기:** 같은 폴더에 **같은 파일 이름**의 JPG를 올려서 덮어써요.
@@ -34,22 +34,30 @@ SWIC Korea 회사 홈페이지의 원본 파일이에요. **이 저장소가 유
 **GitHub에서 사진 올리는 법:** 해당 폴더로 들어가서 **Add file → Upload files** → 파일을 끌어다 놓고 → **Commit changes**를 눌러요.
 
 ### 3. 페이지 구조 한눈에 보기
-| 파일 / 폴더 | 내용 |
-|---|---|
-| `index.html` / `index.htm` | 메인 (두 파일 내용이 같아야 해요. 예전 주소 호환용) |
-| `1-x` | SWIC KOREA (회사 소개, 정책 4개, 인증서) |
-| `2-x` | FABRICATION (Offshore, Marine, Plant, Pipe Spool) |
-| `3-0` | ENGINEERING |
-| `4-x` | FACILITIES (개요, 본사, 1공장, 2공장) |
-| `5-0` | QHSE |
-| `6-0` | CONTACT US |
-| `9-x` | 개인정보처리방침, 이용약관 |
+페이지 주소는 **파일 이름에서 `.html`을 뺀 것**이에요. 예: `offshore.html` → `www.sukwoo21.com/offshore`
+
+| 파일 | 홈페이지 주소 | 내용 |
+|---|---|---|
+| `index.html` | www.sukwoo21.com | 메인 |
+| `about.html` | /about | SWIC KOREA - 회사 소개 |
+| `ims-policy.html`, `esg-policy.html`, `human-rights.html`, `code-of-ethics.html` | /ims-policy 등 | 정책 4개 |
+| `quality-certificate.html` | /quality-certificate | 인증서 |
+| `offshore.html`, `marine.html`, `plant.html`, `pipe-spool.html` | /offshore 등 | FABRICATION |
+| `engineering.html` | /engineering | ENGINEERING |
+| `facilities.html`, `headquarters.html`, `factory-1.html`, `factory-2.html` | /facilities 등 | FACILITIES (개요, 본사, 1공장, 2공장) |
+| `qhse.html` | /qhse | QHSE |
+| `contact.html` | /contact | CONTACT US |
+| `privacy-policy.html`, `terms.html` | /privacy-policy, /terms | 개인정보처리방침, 이용약관 |
+
+- **페이지 안에서 다른 페이지로 링크할 때**는 `.html` 없이 써요. 예: `<a href="offshore">`
+- 새 페이지를 만들면 `sitemap.xml`에도 주소를 한 줄 추가해요.
 | `css/site.css` | 디자인 (맨 위 목차 참고) |
 | `js/site.js` | 슬라이드, 영상, 표 같은 동작 |
 | `img/`, `images/` | 사진 / 로고·배경 |
 
 ### 4. 이런 건 지우거나 바꾸지 마세요
 - `google*.html`, `naver*.html`: 구글, 네이버 검색 등록 확인용
+- 페이지 파일 이름: 바꾸면 홈페이지 주소가 바뀌어서 예전 링크와 검색 결과가 깨져요
 - `.github/`, `tools/`: 자동 배포와 사진 변환
 - `CNAME`(있다면): 도메인 연결 설정
 
