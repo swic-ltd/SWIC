@@ -75,7 +75,7 @@ jobs:
         run: |
           mkdir _site
           rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'tools' \
-                   --exclude 'README.md' --exclude 'CLAUDE.md' ./ _site/
+                   --exclude 'README.md' --exclude 'CLAUDE.md' --exclude '_headers' ./ _site/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

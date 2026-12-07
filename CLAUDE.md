@@ -53,6 +53,9 @@ Claude는 단순한 코딩 도우미가 아니라 **수석 소프트웨어 아�
 - **작업 시작 전 반드시:** 최신 상태를 받고(`git pull`), 지난 작업 이후 사용자가 바꾼 커밋과 파일을 `git log`/`git diff`로 확인해 **먼저 요약해서 알린 뒤** 그 위에서 작업한다. 사용자의 수정을 덮어쓰지 않는다.
 - 페이지 생성 스크립트는 쓰지 않는다(은퇴). HTML 파일을 직접 고친다.
 - 사진의 WebP는 `.github/workflows/site.yml`이 push 때 자동 생성한다(`tools/images.py`). 배포도 이 워크플로가 한다(Pages 소스 = GitHub Actions). 홈페이지에는 `tools/`, `README.md`, `CLAUDE.md`, `.github/`를 올리지 않는다.
+- **Cloudflare Pages 시험 배포(2026-12-07~):** 같은 저장소를 Cloudflare Pages에도 연결해 `www.swic-int.com`으로 시험 운영한다(빌드 명령 `sh tools/cloudflare-build.sh`, 출력 폴더 `_site`). main에 push하면 GitHub Pages와 Cloudflare 양쪽에 배포된다.
+  - `_headers`는 Cloudflare 전용 파일로, swic-int 주소와 pages.dev 주소에만 검색 제외(noindex)를 건다. **sukwoo21.com 주소를 절대 넣지 않는다.** GitHub 배포에서는 빠진다.
+  - 홈페이지에서 빼는 파일을 바꿀 때는 `.github/workflows/site.yml`과 `tools/cloudflare-build.sh` 두 곳을 같이 고친다.
 - 코드에는 한국어 주석으로 구역을 표시한다(사용자가 직접 수정함). 새로 만드는 구역에도 같은 방식으로 주석을 단다.
 
 - 공개 전 확인: 수정한 결과는 Claude 미리보기(아티팩트)로 먼저 보여주고, 승인 후 커밋한다.

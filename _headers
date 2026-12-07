@@ -1,0 +1,11 @@
+# Cloudflare Pages 전용 설정이에요. GitHub Pages(www.sukwoo21.com)에는 적용되지 않아요.
+# swic-int.com은 Cloudflare 시험용 사본이라 검색엔진에 올리지 않아요(대표 주소는 www.sukwoo21.com).
+# 주의: sukwoo21.com 주소는 여기에 절대 넣지 마세요. 넣으면 회사 홈페이지가 검색에서 빠져요.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://swic-int.com/*
+  X-Robots-Tag: noindex
+https://www.swic-int.com/*
+  X-Robots-Tag: noindex
