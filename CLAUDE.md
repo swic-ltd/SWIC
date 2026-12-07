@@ -45,7 +45,7 @@ Claude는 단순한 코딩 도우미가 아니라 **수석 소프트웨어 아�
 - `data/references.js`: Fabrication References 표 데이터(7개 분야). 일반 스크립트 형식이라 PC 파일로 열어도, IE에서도 표가 보인다.
 - `img/`: 페이지 사진(원래 사이트와 같은 폴더 구조). `images/`: 로고, 배경 등 공통 이미지.
 - `robots.txt`: 모든 검색엔진 허용. `sitemap.xml`: `https://www.sukwoo21.com/` 짧은 주소 기준. 페이지를 추가·삭제하면 함께 고친다.
-- 구글 서치 콘솔 소유권은 가비아 DNS의 TXT(`google-site-verification=...`)로 확인한다(도메인 속성 sukwoo21.com). 예전 `google*.html` 확인 파일은 2026-12-07 삭제했다. 네이버 소유 확인 파일(`naver*.html`)은 지우지 않는다. `robots.txt` 맨 아래 `#DaumWebMasterTool:` 줄은 다음(Daum) 웹마스터도구 소유 확인용이라 지우지 않는다.
+- 구글 서치 콘솔 소유권은 가비아 DNS의 TXT(`google-site-verification=...`)로 확인한다(도메인 속성 sukwoo21.com). 예전 `google*.html` 확인 파일은 2026-12-07 삭제했다. 네이버 서치어드바이저 소유 확인 파일(`naver6d08f372d9ec4715df8eb26fdf06f0c8.html`, 2026-12-07 jeen 계정으로 등록)은 지우지 않는다(네이버는 DNS 인증 미지원). `robots.txt` 맨 아래 `#DaumWebMasterTool:` 줄은 다음(Daum) 웹마스터도구 소유 확인용이라 지우지 않는다.
 
 ## 작업 방식
 
